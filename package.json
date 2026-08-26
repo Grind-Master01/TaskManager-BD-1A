@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  },
+  "name": "bt-group-1a-bd",
+  "version": "1.0.0",
+  "description": "Task Manager API",
+  "main": "Task Api.js",
+  "scripts": {
+    "start": "node Task-Api.js",
+    "dev": "nodemon Task-Api.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
